@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contractor AI | AI Tools for Commercial Construction</title>
+  <meta name="description" content="Contractor AI helps commercial construction teams use AI for estimating, scheduling, RFI management, project documentation, and field operations. Practical guides for GCs, subs, and owners." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f5f0; color: #1a1a14; line-height: 1.7; }
+    header { background: #2c2c1e; color: #fff; padding: 2.5rem 1.5rem; text-align: center; }
+    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.05rem; opacity: 0.85; }
+    nav { background: #4a4a32; display: flex; justify-content: center; gap: 1.5rem; padding: 0.75rem 1.5rem; flex-wrap: wrap; }
+    nav a { color: #d4d4a8; text-decoration: none; font-size: 0.95rem; font-weight: 500; }
+    nav a:hover { color: #fff; }
+    main { max-width: 900px; margin: 2.5rem auto; padding: 0 1.5rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 { font-size: 1.5rem; color: #2c2c1e; border-bottom: 2px solid #d4d4a8; padding-bottom: 0.4rem; margin-bottom: 1rem; }
+    h3 { font-size: 1.1rem; color: #4a4a32; margin: 1.2rem 0 0.4rem; }
+    p { margin-bottom: 0.9rem; }
+    ul { margin: 0.5rem 0 1rem 1.5rem; }
+    li { margin-bottom: 0.4rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+    th { background: #2c2c1e; color: #fff; padding: 0.6rem 0.8rem; text-align: left; }
+    td { padding: 0.55rem 0.8rem; border-bottom: 1px solid #e0e0c8; }
+    tr:nth-child(even) td { background: #f0f0e4; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+    .card { background: #fff; border: 1px solid #e0e0c8; border-radius: 8px; padding: 1.2rem; }
+    .card h3 { margin-top: 0; }
+    footer { background: #2c2c1e; color: #d4d4a8; text-align: center; padding: 1.5rem; font-size: 0.9rem; margin-top: 3rem; }
+    footer a { color: #fff; font-weight: 600; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>🏗️ Contractor AI</h1>
+  <p>Practical AI guides for commercial construction teams</p>
+</header>
+<nav>
+  <a href="#usecases">Use Cases</a>
+  <a href="#estimating">Estimating</a>
+  <a href="#docs">Documentation</a>
+  <a href="#scheduling">Scheduling</a>
+  <a href="#field">Field Ops</a>
+</nav>
+<main>
+  <section id="intro">
+    <p>AI is changing how commercial construction teams work — from the estimating desk to the field. This guide covers where AI tools are actually delivering results for GCs, subcontractors, and project owners today, and where the practical limitations still are.</p>
+    <p>Learn more at <a href="https://contractor-ai.com" target="_blank" rel="noopener">contractor-ai.com</a>.</p>
+  </section>
+
+  <section id="usecases">
+    <h2>Where AI is Being Used in Construction</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Estimating & Takeoffs</h3>
+        <p>AI-assisted takeoff tools are reducing the time to produce quantity surveys from drawings. PDF plan sets can now be processed automatically for material counts, with the estimator validating output rather than counting from scratch.</p>
+      </div>
+      <div class="card">
+        <h3>RFI & Submittal Management</h3>
+        <p>LLMs can draft RFI responses by searching project specifications and prior submittals. Teams using AI here report significant reductions in response time and back-and-forth on standard spec questions.</p>
+      </div>
+      <div class="card">
+        <h3>Daily Reports & Field Logs</h3>
+        <p>Voice-to-text and AI drafting tools let superintendents produce daily reports from voice notes or photos. The AI formats the report; the super reviews and approves. Faster than typing from scratch.</p>
+      </div>
+      <div class="card">
+        <h3>Contract & Scope Review</h3>
+        <p>AI can surface missing scope, conflicting spec sections, and unusual contract language in a fraction of the time manual review takes. Useful for preconstruction and subcontractor scope gap analysis.</p>
+      </div>
+      <div class="card">
+        <h3>Schedule Analysis</h3>
+        <p>AI tools are being used to flag CPM schedule risks, identify float erosion, and model delay scenarios. Most practical when tied to a structured P6 or MS Project export rather than free-form input.</p>
+      </div>
+      <div class="card">
+        <h3>Safety Documentation</h3>
+        <p>AI-assisted JHA and toolbox talk generation is reducing the time safety managers spend on routine documentation. Custom-trained models on project-specific hazards are more useful than generic tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="estimating">
+    <h2>AI in Estimating</h2>
+    <h3>What Works</h3>
+    <ul>
+      <li>Automated quantity takeoff from PDF plan sets (structural, mechanical, civil)</li>
+      <li>Historical bid comparison — flagging line items outside normal ranges</li>
+      <li>Spec section parsing — pulling relevant spec requirements into the estimate workflow</li>
+      <li>Subcontractor scope letter drafting from scope sheets</li>
+    </ul>
+    <h3>Current Limitations</h3>
+    <ul>
+      <li>AI takeoffs still require estimator validation — error rates are real, especially on complex drawings</li>
+      <li>Custom assemblies and non-standard construction methods require manual input</li>
+      <li>Pricing data is only as current as the model's training or the database you connect it to</li>
+      <li>AI does not replace the experienced estimator — it accelerates routine tasks</li>
+    </ul>
+    <h3>Practical Starting Point</h3>
+    <p>Start with one repetitive estimate type — structural concrete, for example — and test an AI takeoff tool against a manual takeoff on a bid you've already won. Measure accuracy before deploying on live bids.</p>
+  </section>
+
+  <section id="docs">
+    <h2>AI for Project Documentation</h2>
+    <table>
+      <thead><tr><th>Document Type</th><th>AI Application</th><th>Maturity</th></tr></thead>
+      <tbody>
+        <tr><td>RFIs</td><td>Draft responses from spec search</td><td>High — several tools in production</td></tr>
+        <tr><td>Submittals</td><td>Spec compliance checking</td><td>Medium — works well on mechanical/electrical</td></tr>
+        <tr><td>Daily Reports</td><td>Voice-to-structured-report</td><td>High — available in field apps today</td></tr>
+        <tr><td>Meeting Minutes</td><td>Transcript summary and action items</td><td>High — general purpose tools work</td></tr>
+        <tr><td>Change Orders</td><td>Draft CO language from field notes</td><td>Medium — requires human review on pricing</td></tr>
+        <tr><td>Punch Lists</td><td>Photo-to-deficiency item</td><td>Early — improving rapidly</td></tr>
+        <tr><td>Safety Incidents</td><td>Draft incident reports from photos/notes</td><td>Medium — legal review still required</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="scheduling">
+    <h2>AI-Assisted Scheduling</h2>
+    <h3>Schedule Risk Identification</h3>
+    <p>AI can analyze CPM schedules for common risk patterns: near-zero float on critical paths, unrealistic durations for complex activities, missing predecessor logic, and resource loading conflicts. This is faster than manual schedule audits and surfaces issues earlier.</p>
+    <h3>Delay Analysis</h3>
+    <p>When delays occur, AI can help build a timeline from daily reports, RFIs, submittals, and weather data — the inputs needed for a time impact analysis. The output still needs review from a scheduling expert, but the data aggregation step is dramatically faster.</p>
+    <h3>Look-Ahead Schedules</h3>
+    <p>3-week look-ahead generation from master schedule data is a practical AI application today. The superintendent reviews and adjusts — the AI produces the draft structure from the CPM.</p>
+  </section>
+
+  <section id="field">
+    <h2>Field Operations</h2>
+    <h3>Mobile AI Tools</h3>
+    <ul>
+      <li><strong>Photo documentation:</strong> AI tagging and organization of field photos by location, trade, and date</li>
+      <li><strong>Voice logs:</strong> Superintendents recording observations by voice — AI converts to structured daily log entries</li>
+      <li><strong>Drawing access:</strong> AI-searchable drawing sets let field staff find spec details without flipping through PDFs</li>
+      <li><strong>Safety walks:</strong> Photo-based hazard identification — early stage, but improving</li>
+    </ul>
+    <h3>What Field Teams Actually Use</h3>
+    <p>The highest adoption in field operations is currently voice-to-daily-report and meeting transcription. Both deliver time savings with low risk — the superintendent or PM still reviews before anything is submitted.</p>
+    <p>Lower adoption: AI-generated schedules and automated punch lists. These require more trust in the AI output than most field teams are comfortable with today.</p>
+  </section>
+</main>
+<footer>
+  <p>Built by <a href="https://contractor-ai.com" target="_blank" rel="noopener">Contractor AI</a> — practical AI for commercial construction.</p>
+  <p style="margin-top:0.5rem; font-size:0.8rem;">AI consulting for construction teams available at <a href="https://contractor-ai.com" target="_blank" rel="noopener">contractor-ai.com</a>.</p>
+</footer>
+</body>
+</html>
